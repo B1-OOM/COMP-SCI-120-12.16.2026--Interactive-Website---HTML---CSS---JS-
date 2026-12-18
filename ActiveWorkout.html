@@ -1,14 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script src="ActiveWorkout.js" defer></script>
+    <link rel="stylesheet" href="ActiveWorkout.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Active Workout</title>
 </head>
     <body>
         <nav>
-            <p><a href="Index.html">End Workout</a></p>
+            <button id="EndWorkout" type="button">End Workout</button>
         </nav>
-        <h1>Active Workout</h1>
+        <header>
+            <h1>Active Workout:</h1>
+            <strong><p>Workout Time:<time id="WorkoutTime" datetime="2026-12-17T00:00:00">00:00:00</time></p></strong>
+        </header>
+        <section id="EnterNewExerciseSection">
+            <h2>Enter your next exercise info below:</h2>
+            <p>Enter exercise name:<input type="text" class="ClearInput" id="ExerciseName" placeholder="Enter Exercise Name"></p>
+            <p>Enter muscle group:<input type="text" class="ClearInput" id="MuscleGroup" placeholder="Enter Muscle Group"></p>
+            <button id="StartSet" type="button">Start Set</button>
+        </section>
+        <section id="CurrentExerciseSection" hidden>
+            <h2>Current Set:</h2>
+            <p><button id="EndSet" type="button">End Set</button> <button id="LogSet" type="button">Log Set</button></p>
+            <p>Enter set info:<select class="ClearInput" id="SetType">
+                <option value="Warm-up">Warm-up</option>
+                <option value="Working">Working</option>
+                <option value="Drop-Set">Drop-Set</option>
+                <option value="Failure">Failure</option>
+            </select></p>
+            <p>Weight:<input type="number" class="ClearInput" id="WeightUsed" placeholder="Enter Weight Used"></p>
+            <button id="AddRep" type="button">Add Rep</button>
+
+            <h3>Current Set:</h3>
+            <p class="ClearInput" id="SetBuilder"></p>
+        </section>
+        <footer id="WorkoutHistory">
+            <h2>Workout History:</h2>
+            <h3 id="TotalSets">Total Sets:</h3>
+            <h3 id="TotalReps">Total Reps:</h3>
+            <ul id="WorkoutHistory"></ul>
+        </footer>
     </body>
 </html>
