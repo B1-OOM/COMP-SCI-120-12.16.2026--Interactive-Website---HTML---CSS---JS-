@@ -13,8 +13,22 @@ setInterval(updateCurrentTime, 1000);
 document.getElementById('startEmptyWorkout').addEventListener('click', () => {
     window.location.href = 'ActiveWorkout.html';
 });
+    
 
-document.getElementById('startExistingWorkout').addEventListener('click', () => {
-    window.location.href = 'ActiveWorkout.html';
+// Handles the total reps calculation when the Calculate Total Reps button is clicked
+function calcReps(Sets, Reps) {
+    return Sets * Reps;
+}
+
+document.getElementById('CalculateTotalReps').addEventListener('click', () => {
+    const totalSets = parseInt(document.getElementById('TotalSets').value);
+    const repsPerSet = parseInt(document.getElementById('RepsPerSet').value);
+    
+    if (isNaN(totalSets) || isNaN(repsPerSet)) {
+        alert("Please enter valid numbers for both total sets and reps per set.");
+        return;
+    }
+    
+    const totalReps = calcReps(totalSets, repsPerSet);
+    document.getElementById('TotalRepsOutput').textContent = totalReps;
 });
-
