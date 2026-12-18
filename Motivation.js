@@ -1,3 +1,3 @@
 document.getElementById('BackToIndex').addEventListener('click', () => {
-    window.location.href = 'Index.html';
+    window.location.href = 'index.html';
 });

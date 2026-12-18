@@ -10,7 +10,7 @@ let RepCounter = 0;
 
 //Handles the navigation to the Index page when the End Workout button is clicked on the ActiveWorkout page
 document.getElementById('EndWorkout').addEventListener('click', () => {
-    window.location.href = 'Index.html';
+    window.location.href = 'index.html';
 });
 
 //Handles the Start Set button functions.
