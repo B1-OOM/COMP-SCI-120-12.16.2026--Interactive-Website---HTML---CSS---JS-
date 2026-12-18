@@ -1,0 +1,10 @@
+nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+}
