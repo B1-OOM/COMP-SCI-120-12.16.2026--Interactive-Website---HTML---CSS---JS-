@@ -1,0 +1,26 @@
+body {
+    background: linear-gradient(to top, red, blue)
+}
+
+Figure > Figcaption {
+    text-align: center;
+    font-style: italic;
+    font-size: 0.9em;
+    color: whitesmoke;
+}
+
+img {
+    margin-inline: auto;
+    display: block;
+    width: 100%;
+    max-width: 40rem;
+    height: auto;
+}
+
+video {
+    margin-inline: auto;
+    display: block;
+    width: 70%;
+    max-width: 40rem;
+    height: auto;
+}

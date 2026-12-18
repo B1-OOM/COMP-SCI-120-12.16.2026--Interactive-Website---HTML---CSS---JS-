@@ -13,6 +13,9 @@ setInterval(updateCurrentTime, 1000);
 document.getElementById('startEmptyWorkout').addEventListener('click', () => {
     window.location.href = 'ActiveWorkout.html';
 });
+document.getElementById('Motivation').addEventListener('click', () => {
+    window.location.href = 'Motivation.html';
+});
     
 
 // Handles the total reps calculation when the Calculate Total Reps button is clicked
